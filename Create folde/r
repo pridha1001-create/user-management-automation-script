@@ -1,0 +1,2 @@
+sudo install -d -m 755 /home/admin/user_mgmt/{backups,logs}
+
